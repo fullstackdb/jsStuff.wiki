@@ -1,0 +1,76 @@
+Structure
+-----------
+
+- JavaScript Core
+  - [Solutions](http://petstore.swagger.io/)
+  - [Articles](http://petstore.swagger.io/)
+  - [Tutorials](http://petstore.swagger.io/)
+  - [Video](http://petstore.swagger.io/)
+  - [Podcasts](http://petstore.swagger.io/)
+  - [Books](http://petstore.swagger.io/)
+- JavaScript Angular
+  - [Solutions](http://petstore.swagger.io/)
+  - [Articles](http://petstore.swagger.io/)
+  - [Tutorials](http://petstore.swagger.io/)
+  - [Video](http://petstore.swagger.io/)
+  - [Podcasts](http://petstore.swagger.io/)
+- JavaScript React
+  - [Solutions](http://petstore.swagger.io/)
+  - [Articles](http://petstore.swagger.io/)
+  - [Tutorials](http://petstore.swagger.io/)
+  - [Video](http://petstore.swagger.io/)
+  - [Podcasts](http://petstore.swagger.io/)
+- JavaScript React Native
+  - [Solutions](http://petstore.swagger.io/)
+  - [Articles](http://petstore.swagger.io/)
+  - [Tutorials](http://petstore.swagger.io/)
+  - [Video](http://petstore.swagger.io/)
+  - [Podcasts](http://petstore.swagger.io/)
+- JavaScript View.js
+  - [Solutions](http://petstore.swagger.io/)
+  - [Articles](http://petstore.swagger.io/)
+  - [Tutorials](http://petstore.swagger.io/)
+  - [Video](http://petstore.swagger.io/)
+  - [Podcasts](http://petstore.swagger.io/)
+- JavaScript Meteor
+  - [Solutions](http://petstore.swagger.io/)
+  - [Articles](http://petstore.swagger.io/)
+  - [Tutorials](http://petstore.swagger.io/)
+  - [Video](http://petstore.swagger.io/)
+  - [Podcasts](http://petstore.swagger.io/)
+- JavaScript Node.js
+  - [Solutions](http://petstore.swagger.io/)
+  - [Articles](http://petstore.swagger.io/)
+  - [Tutorials](http://petstore.swagger.io/)
+  - [Video](http://petstore.swagger.io/)
+  - [Podcasts](http://petstore.swagger.io/)
+- JavaScript Gamedev
+  - [Solutions](http://petstore.swagger.io/)
+  - [Articles](http://petstore.swagger.io/)
+  - [Tutorials](http://petstore.swagger.io/)
+  - [Video](http://petstore.swagger.io/)
+  - [Podcasts](http://petstore.swagger.io/)
+- JavaScript PWA
+  - [Solutions](http://petstore.swagger.io/)
+  - [Articles](http://petstore.swagger.io/)
+  - [Tutorials](http://petstore.swagger.io/)
+  - [Video](http://petstore.swagger.io/)
+  - [Podcasts](http://petstore.swagger.io/)
+- JavaScript other frameworks
+  - [Solutions](http://petstore.swagger.io/)
+  - [Articles](http://petstore.swagger.io/)
+  - [Tutorials](http://petstore.swagger.io/)
+  - [Video](http://petstore.swagger.io/)
+  - [Podcasts](http://petstore.swagger.io/)
+- CSS
+  - [Solutions](http://petstore.swagger.io/)
+  - [Articles](http://petstore.swagger.io/)
+  - [Tutorials](http://petstore.swagger.io/)
+  - [Video](http://petstore.swagger.io/)
+  - [Podcasts](http://petstore.swagger.io/)
+- Algorithms
+  - [Books](http://petstore.swagger.io/)
+  - [Articles](http://petstore.swagger.io/)
+  - [Courses](http://petstore.swagger.io/)
+  - [Video](http://petstore.swagger.io/)
+  - [Podcasts](http://petstore.swagger.io/)
