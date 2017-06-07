@@ -1,0 +1,11 @@
+Useful links CSS Solutions
+-----------
+- [Fontello](http://fontello.com/) [font]
+- [cssdesignawards](http://cssdesignawards.com/) [best-works]
+- [tympanus](https://tympanus.net/codrops/) [best-works]
+- [Bootstrap solutions](https://www.bootply.com/) [en]
+- [Choose color palette](http://colorsupplyyy.com/app/)
+- [Canvas Gear Animation](https://codepen.io/garetmckinley/pen/JbjKzo) 
+- [Div hover effect](https://codepen.io/paolocavanna/pen/qNKAyX) 
+- [Div animation](https://medium.com/net-magazine/create-a-set-of-micro-animations-6bb42a292f8b) [en]
+- [Div animation within scroll](https://codepen.io/valhead/pen/rfump) [en]
