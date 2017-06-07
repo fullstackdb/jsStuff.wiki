@@ -1,6 +1,9 @@
-- CSS
-  - [Solutions](http://petstore.swagger.io/)
-  - [Articles](http://petstore.swagger.io/)
-  - [Tutorials](http://petstore.swagger.io/)
-  - [Video](http://petstore.swagger.io/)
-  - [Podcasts](http://petstore.swagger.io/)
+### CSS
+
+[Solutions](https://github.com/fullstackdb/jsStuff/wiki/Useful-links-CSS-Solutions)
+
+[Articles](https://github.com/fullstackdb/jsStuff/wiki/Useful-links-CSS-Articles)
+
+[Tutorials](https://github.com/fullstackdb/jsStuff/wiki/Useful-links-CSS-Tutorials)
+
+[Books](https://github.com/fullstackdb/jsStuff/wiki/Useful-links-CSS-Books)
